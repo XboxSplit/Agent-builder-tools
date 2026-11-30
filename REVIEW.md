@@ -15,7 +15,7 @@ Extended guidelines
    
 
  ## Severity & Risk Assessment 
-      Work order top>bottom
+ Work order top>bottom
  - Top priority: Data Loss/Corruption, Game Breaking Problems
  - Critical: Buffer OverFlow, DeadLock, Race Condition, Null Dereferences, Infinite Loops
  - Severe: Unhandled Exceptions, Improper Initialization
@@ -27,9 +27,9 @@ Extended guidelines
    
 
  ## Testing & Verification
- -After a successful review and have taken the proper notes, refer to any flags listed (If any) and verify that nothing suboptimal happened/problems appeared(If  did refer to next rule), When done with one flag continue until all other flags listed are checked and completed. When done with all flags remove the flag status from everything marked.
+ - After a successful review and have taken the proper notes, refer to any flags listed (If any) and verify that nothing suboptimal happened/problems appeared(If  did refer to next rule), When done with one flag continue until all other flags listed are checked and completed. When done with all flags remove the flag status from everything marked.
  - (Skip if nothing went wrong) If a problem/anomaly has occurred while verifying a flag than attempt to troubleshoot and find the cause of the error, if no cause for the error is apparent with a reasonable time a compatibility patch should be attempted with the help of all available tools and resources at hand, If compatibility patch is able to be made then a rollback shall be initiated to the closest previous app version.
- - While most of the time a rollback shouldn't be enforced, it is still a good practice to not preform any important changes right before a review is to be held.
+ - While most of the time a rollback shouldn't be enforced, it is still a good practice to not perform any important changes right before a review is to be held.
  - A new rollback save instance shall be created every new project version, When a rollback reaches a 3 version difference from the current version, it is to be compressed and moved out the rollback folder into a folder for old rollbacks. At an agents suggest it is possible to purge old rollbacks with little to no use. 
  - Before a new major version is pushed out, Review the current structure and if possible, ensure the version from the switch will crossover with no problems that would suspend launch. Should such a problem be arise the launch of the new version will be suspended until said problem no longer an issue.
    
