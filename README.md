@@ -18,6 +18,9 @@
 
   <details>
   <summary>Sub-Sections</summary>
+
+  > [!TIP]
+  > These links lead to unfinished pages
   
   [SubSec/Review-Guidelines-Handling.md](SubSec/Review-Guidelines-Handling.md)
   
