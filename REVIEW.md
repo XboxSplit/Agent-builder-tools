@@ -1,7 +1,7 @@
 ---
 Extended guidelines
- - [SubSec/Review-Guidelines:UserExpr.md](SubSec/Review-Guidelines:UserExpr.md)
- - [SubSec/Review-Guidelines:Handling.md](SubSec/Review-Guidelines:Handling.md)
+ - [SubSec/Review-Guidelines-UserExpr.md](SubSec/Review-Guidelines-UserExpr.md)
+ - [SubSec/Review-Guidelines-Handling.md](SubSec/Review-Guidelines-Handling.md)
 ---
  # REVIEW.md
 
