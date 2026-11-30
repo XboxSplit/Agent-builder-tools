@@ -18,7 +18,7 @@
 
  [SPLIT profile](https://github.com/XboxSplit)
 
- [1^]: Footnote-sample-text
+ [^1]: Footnote-sample-text
 
 
  <!-- Super Secret text -->
