@@ -12,7 +12,7 @@ Extended guidelines
  - Narrow down patch-logs/pre OR post review changes to ensure clarification instead of broad logs that could refer to half of the project. An exception to that rule proceeds that the log is only fitting to be a general change (ie; rewrote entire call function to provide better predictability. | Flagged all of logic file for possible leak.)
  - Pertaining to the previous rule, all changes/fixes should focused on a explicit focal problem that would be better be taken care of in a more precise manner, same exception persists in this rule.
  - A version number folder should be locatable, each version should have a log of the updates instated at the version, the version is to follow a semantic versioning system (x>major y>minor z>patch) the version will start at 0.0.0.alpha.1.
- - Review notes, actions taken, everything discussed, what failed, overall thoughts, what hopes are for next review. Ever
+   
 
  ## Severity & Risk Assessment 
       Work order top>bottom
@@ -23,7 +23,8 @@ Extended guidelines
  - Mild: UI Clipping, Unhandled Edge-Case Inputs, Suboptimal Database Queries
  - Observe: Deprecated API Usage, High Cyclomatic Complexity, Unstable Resource Spikes
  - Flag: Simply anything that isn't major enough to cause immediate harm and doesn't require attention at that particular time (Should still be tested and verified after a review to 
- - Do-Not-flag: Dev Note Typos, Dead Code/Unused Variables, Code Formatting And Style Inconsistencies, General Eye "cringe" (Still make a note to get it redone eventually for aesthetics)   
+ - Do-Not-flag: Dev Note Typos, Dead Code/Unused Variables, Code Formatting And Style Inconsistencies, General Eye "cringe" (Still make a note to get it redone eventually for aesthetics)
+   
 
  ## Testing & Verification
  -After a successful review and have taken the proper notes, refer to any flags listed (If any) and verify that nothing suboptimal happened/problems appeared(If  did refer to next rule), When done with one flag continue until all other flags listed are checked and completed. When done with all flags remove the flag status from everything marked.
@@ -31,5 +32,10 @@ Extended guidelines
  - While most of the time a rollback shouldn't be enforced, it is still a good practice to not preform any important changes right before a review is to be held.
  - A new rollback save instance shall be created every new project version, When a rollback reaches a 3 version difference from the current version, it is to be compressed and moved out the rollback folder into a folder for old rollbacks. At an agents suggest it is possible to purge old rollbacks with little to no use. 
  - Before a new major version is pushed out, Review the current structure and if possible, ensure the version from the switch will crossover with no problems that would suspend launch. Should such a problem be arise the launch of the new version will be suspended until said problem no longer an issue.
+   
 
+## Review Strategy
+- Review notes, actions taken, everything discussed, what failed, overall thoughts, what hopes are for next review. Everything related to the review should be included inside the report.
+- Each summary report should be significantly detailed and be written as if as a game development company truly hired a researcher who gives insights on the process.
+- the comment style should be informative and helpful, never too much of a negative attitude and looking on how to improve what's needed.
 
