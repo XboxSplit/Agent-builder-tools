@@ -24,10 +24,8 @@
  | Narrow down patch-logs/pre OR post review changes to ensure clarification instead of broad logs that could refer to half of the project. An exception to that rule proceeds that the log is only fitting to be a general change (ie; rewrote entire call function to provide better predictability. 'Flagged all of logic       file for possible leak'.) |
  | Pertaining to the previous rule, all changes/fixes should focused on a explicit focal problem that would be better be taken care of in a more precise manner, same exception persists in this rule. |
  | A version number folder should be locatable, each version should have a log of the updates instated at the version, the version is to follow a semantic versioning system (x>major y>minor z>patch) the version will start at 0.0.0-alpha.1. |
-   
 
-   
-
+_____
 
  | Severity & Risk Assessment | Work order top>bottom |
  | :------------ | :---------: |
@@ -39,16 +37,7 @@
  | Observe: | Deprecated API Usage, High Cyclomatic Complexity, Unstable Resource Spikes |
  | Flag: | Simply anything that isn't major enough to cause immediate harm and doesn't require attention at that particular time. (Is to be tested and diagnosed/verified after the next review happens.) |
  | Do-Not-flag: | Dev Note Typos, Dead Code/Unused Variables, Code Formatting And Style Inconsistencies, General Eye "cringe" (Still make a note to get it redone eventually for aesthetics.) |
- 
-
- - Top priority: Data Loss/Corruption, Game Breaking Problems
- - Critical: Buffer OverFlow, DeadLock, Race Condition, Null Dereferences, Infinite Loops
- - Severe: Unhandled Exceptions, Improper Initialization
- - Midline:  Memory Leak, False Conditional Checks, Off By One Error
- - Mild: UI Clipping, Unhandled Edge-Case Inputs, Suboptimal Database Queries
- - Observe: Deprecated API Usage, High Cyclomatic Complexity, Unstable Resource Spikes
- - Flag: Simply anything that isn't major enough to cause immediate harm and doesn't require attention at that particular time. (Is to be tested and diagnosed/verified after the next review happens.)
- - Do-Not-flag: Dev Note Typos, Dead Code/Unused Variables, Code Formatting And Style Inconsistencies, General Eye "cringe" (Still make a note to get it redone eventually for aesthetics.)
+ _____
    
 
  ## Testing & Verification
