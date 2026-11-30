@@ -1,7 +1,7 @@
 ---
 Extended guidelines
- - Split/Review-Guidelines:UserExpr.md
- - Split/Review-Guidelines:Handling/Code.md
+ - SubSec/Review-Guidelines:UserExpr.md
+ - SubSec/Review-Guidelines:Handling/Code.md
 ---
  # Review guidelines
 
