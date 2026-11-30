@@ -18,19 +18,23 @@
 
  [SPLIT profile](https://github.com/XboxSplit)
 
- [1^]: Footnote-sample-text
+ [^1]: Footnote-sample-text
 
- [1^]
+ [^1]
 
  <!-- Super Secret text -->
 
  >There is "Highlighted" text
 
- > [!WARNING]  >[!NOTE]
+ > [!WARNING]
+ > Sample warning text
 
--Table
+ > [!NOTE]
+ > Sample note text
+
+**Table**
+
  |   L   |    C   |   R   |
- | :---- | :----: | ----: |
  | :---- | :----: | ----: |
  |   <   |    ^   |   >   |
 
@@ -47,8 +51,10 @@
 
  </details>
 
- <details>Second menu
- <detail>again
- 
+ <details>
+ <summary>Second menu</summary>
+
+ again
+
  </details>
 
