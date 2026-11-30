@@ -24,9 +24,8 @@ ____
   <details>
   <summary>Sub-Sections</summary>
   
-  
   [SubSec/Review-Guidelines-Handling.md](SubSec/Review-Guidelines-Handling.md)
   
   [SubSec/Review-Guidelines-UserExpr.md](SubSec/Review-Guidelines-UserExpr.md)
 
-<summary/>
+</details>
