@@ -66,7 +66,13 @@ Extended guidelines
  $$10x3-(15+[-]23)=22$$
 
  <details>
- <details> Dropdown?</details>
+ <summary>Click for more</summary>
+
+  **MORE**
+
+ </details>
+
+ <details>Second menu
+ <detail>again
  
-  <summary>Click to expand</summary>
- 
+ </details>
