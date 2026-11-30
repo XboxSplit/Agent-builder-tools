@@ -13,13 +13,14 @@ Extended guidelines
  - Pertaining to the previous point, all changes/fixes should focused on a explicit focal problem that would be better be taken care of in a more precise manner, same exception persists in this point.
 
  ## Severity and Risk Assessment 
- - Top priority:
- - Critical:
- - Severe:
- - Midline:
- - Mild:
- - Observe:
- - No-flag:
+      Work order top>bottom
+ - Top priority: Data Loss/Corruption, Game Breaking Problems
+ - Critical: Buffer OverFlow, DeadLock, Race Condition, Null Dereferences, Infinite Loops
+ - Severe: Unhandled Exceptions, Improper Initialization
+ - Midline:  Memory Leak, False Conditional Checks, Off By One Error
+ - Mild: UI Clipping, Unhandled Edge-Case Inputs, Suboptimal Database Queries
+ - Observe: Deprecated API Usage, High Cyclomatic Complexity, Unstable Resource Spikes
+ - Do-No-flag: Dev Note Typos, Dead code/unused variables, Code formatting and style inconsistencies (Still make a note to get it redone eventually)   
 ------
 
 
