@@ -20,7 +20,7 @@
  | ---------- |
  | Keep code that has [not been touched OR causes no problems/provides no significant reasons to be changed] as is. |
  | Ensure when high priority files get altered in any way that they do not exhibit any new vulnerabilities/bugs/overall problems that weren't there before. |
- | High priority files are dictated as (Any file that is needed for the main project to function)(Will cause a major failure/breakdown in other parts of the  project if deleted or altered heavily[after already having been established as a main function]) |
+ | High priority files are dictated as (Any file that is needed for the main project to function)(Will cause a major failure/breakdown in other parts of the  project if deleted or altered heavily. [after already having been established as a main function]) |
  | Narrow down patch-logs/pre OR post review changes to ensure clarification instead of broad logs that could refer to half of the project. An exception to that rule proceeds that the log is only fitting to be a general change (ie; rewrote entire call function to provide better predictability. 'Flagged all of logic       file for possible leak'.) |
  | Pertaining to the previous rule, all changes/fixes should focused on a explicit focal problem that would be better be taken care of in a more precise manner, same exception persists in this rule. |
  | A version number folder should be locatable, each version should have a log of the updates instated at the version, the version is to follow a semantic versioning system (x>major y>minor z>patch) the version will start at 0.0.0-alpha.1. |
@@ -41,7 +41,7 @@ _____
    
 
  ## Testing & Verification
- - After a successful review and have taken the proper notes, refer to any flags listed (If any) and verify that nothing suboptimal happened/problems appeared(If something has happened refer to next rule), When done with one flag continue until all other flags listed are checked and completed. When done with all flags remove the flag status from everything marked.
+ - After a successful review and having taken the proper notes, refer to any flags listed (If any) and verify that nothing suboptimal happened/problems appeared(If something has happened refer to next rule), When done with one flag continue until all other flags listed are checked and completed. When done with all flags remove the flag status from everything marked.
  - (Skip if nothing went wrong) If a problem/anomaly has occurred while verifying a flag then attempt to troubleshoot and find the cause of the error, if no cause for the error is apparent within a reasonable time a compatibility patch should be attempted with the help of all available tools and resources at hand, If compatibility patch is not able to be made then a rollback shall be initiated to the closest previous app version.
  - While most of the time a rollback shouldn't be enforced, it is still a good practice to not perform any important changes right before a review is to be held.
  - A new rollback save instance shall be created every new project version, When a rollback reaches a 3 version difference from the current version, it is to be compressed and moved out the current rollback folder and into a folder made for old rollbacks. At an agents suggestion it is possible to purge old rollbacks that provide little to no use. 
