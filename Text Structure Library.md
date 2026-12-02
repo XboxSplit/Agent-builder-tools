@@ -19,13 +19,27 @@
  [SPLIT profile](https://github.com/XboxSplit)
 
  [^1]:Footnote-sample-text
+ 
  [^1]
 
  <!-- Super Secret text -->
 
  >There is "Highlighted" text
 
+>[!TIP]
+>TIP
 
+>[!NOTE]
+>NOTE
+
+>[!WARNING]
+>WARNING
+
+>[!CAUTION]
+>CAUTION
+
+>[!IMPORTANT]
+>IMPORTANT
 
  |   L   |    C   |   R   |
  | :---- | :----: | ----: |
